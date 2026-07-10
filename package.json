@@ -1,0 +1,9 @@
+{
+  "name": "fullstack",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "server": "cd backend && pip install -r requirements.txt -q && uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+    "client": "cd frontend && npm run dev"
+  }
+}

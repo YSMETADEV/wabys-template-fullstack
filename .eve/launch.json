@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "command": "cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+      "port": 8000,
+      "role": "backend"
+    },
+    {
+      "name": "web",
+      "command": "cd frontend && npm install && npm run dev -- --port {PORT} --host 127.0.0.1",
+      "role": "frontend"
+    }
+  ]
+}
